@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#1C1A17" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Majestic" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFDElEQVR4nO3dT24URxhA8W5rlpFZBvHHmAVHAHIAcgWcOIeANThCLMwaboG5QjhAAodAyQ0C2ZOFNcKaMZ6u7qqur16/n+SNDbir6/lzT2uY6W/d+PFrJ0Hs1T4AKSeDFopBC8WghWLQQjFooRi0UAxaKAYtFIMWikELxaCFYtBCMWihrPraRyBl5IQWikELxaCFYtBCMWihGLRQDFooq84b0QJxQgvFoIVi0EIxaKEYtFBWtQ+A7uP7N1ufu//oSYUjWYb+4KavPlrCh0tC3vTAsLPzkqOAITGn/DkNZ9CZpUZq1HkZtFAMOqOx09YpnY9BC2XV+eykINyHHJzQQjFooRh0Rg8ePZ3172mbQQvFoDNLnbZO57wMuoChkRpzfv3Bzes+OamgD+9fb33OkMvx6aOF/f3xRe1DWJT+zi0ndCnvXl377tceP/t3xiNZDq+hhWLQhVw1nYd8XeMYtFAMuoCh09cpnZ9BC6XaXY6//ni99bmHPz+d/ThyGzN1CXc8ouzn7EFftvBNrYY95RKi1aij7eeslxxDFp/y51RXxP2cLejURbUW9dQHeK09QIy6nz4oFMosQY/96WxlSuearq1M6cj76YQWikFPlHuqtjKlozJooez13fkrQpT8mGKO4xv7UWqavnt1rfraWt3PWSb0TyNvrI/9eyor8n56yTHSWeFr3dL/PtVsQaf+dDqdY4u6n7NO6KGLih7zXNMz+pSOuJ/9YaVn2/15yU32i/+h9Cjok3VqRNbCubhz/+XW12sMpmpBd93uOCJupEGfi7p3oR8URvuVW+t4PA/DhX/z+vXJO3oeb0rNKsA+nZ0mhFzpeENP6IuSTqbfH/f9h2om6K5r56TStHTe+8PbdV85aezJmvMSJNKGtrDumpeHe60+M+D8ZMc+xjLmWfO0H+J6PTV1ybHp7HQf8T1SLHHNKZp/9dH1yT96/rnykbSv5ZDXZnn66By/zM9O97MfW9QNjr7Wmj01fcmx6e3pfvc208bk+ndKybnO6GtNUT3oXwpcKpA2qKQS56nEfqaoHnQpUzarlR+IJawxVfMPCq+y3rTaUyMSashr2Al9Ucomtrbh5LWNsYigu24Zm3mVpax/MUF33e5H9K1u+q41tbquMRYV9NpSNngp67woRNA1HrRtbnbrmx9hPREefKPvcuxCvAvS+g/mVCEmdG2UCCjrmMKghWLQQjFooaz6nM/h1KJFaCnMhP71hHOnYYmi7F+YoKUcDFooBi0UgxaKQQvFoIUSKugot36UJtK+hQpamsqghWLQQjFooRi0UAxaKNVffXTz4zjQLSDtdnzyuXoz2FcflQxaKKvzQS2NFasfJ7RQDFooIYM+PvlS+xA0QMR9Chm0NFb4N69XYAHbcUILxaCFYtBCMWihhA36+Pd4t4T0TdT9CRu0NMYq4J0XNSBqN05ooRi0UAxaKOHf1u3TP//VPgRtuHvwQ+1D+K7QE/q3oLeGli7yvoQOWkpl0EIxaKEYtFAMWigGLRSDFopBC8WgheKb1ytZ5Gac0EIxaKEYtFAMWigGLZT+3uGNr7UPQsrFCS0UgxaK77EiFCe0UAxaKAYtFIMWikELxVcfFYoTWigGLRSDFopBC8WghWLQQjFoofjm9UJxQgvFoIVi0EIxaKEYtFAMWig+fVQoTmihGLRQDFooBi0UgxaKQQvFoIVi0EIxaKEYtFAMWigGLRSDFopBC+V/+8QJO1ZkRUgAAAAASUVORK5CYII=" />
+<title>Majestic Palace — Gestion</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C1A17;            /* noir chaud (barre latérale / titres) */
+  --ink-soft:#2A2620;
+  --gold:#C9A227;           /* or riche */
+  --gold-deep:#A8841B;
+  --champagne:#E8D7A8;
+  --wine:#6E1F2E;           /* aubergine / bordeaux */
+  --wine-soft:#8c3242;
+  --ivory:#FBF8F2;          /* fond clair */
+  --paper:#FFFFFF;
+  --line:#E7E0D2;
+  --text:#241F19;
+  --muted:#8A8070;
+  --muted-2:#B6AC99;
+  --green:#2E7D52;
+  --green-bg:#E5F2EA;
+  --blue:#2E5AAC;
+  --blue-bg:#E6EDF8;
+  --amber:#B07A12;
+  --amber-bg:#FBF1DC;
+  --red:#B23A48;
+  --red-bg:#F8E6E8;
+  --shadow:0 10px 30px rgba(28,26,23,.10);
+  --shadow-lg:0 24px 60px rgba(28,26,23,.18);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family:'Jost',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:var(--ivory);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit;font-size:15px}
+
+/* ---------- LAYOUT ---------- */
+.app{display:flex;min-height:100vh}
+.sidebar{
+  width:264px;flex-shrink:0;background:var(--ink);color:#EFE7D6;
+  display:flex;flex-direction:column;position:sticky;top:0;height:100vh;
+  border-right:1px solid #00000022;
+}
+.brand{padding:26px 22px 18px;border-bottom:1px solid #ffffff14}
+.brand .crest{display:flex;align-items:center;gap:12px}
+.crest svg{width:34px;height:34px;flex-shrink:0}
+.brand .name{font-family:'Playfair Display',serif;font-weight:700;font-size:21px;letter-spacing:.5px;color:#fff;line-height:1.1}
+.brand .sub{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:3px}
+.nav{padding:14px 12px;flex:1;overflow-y:auto}
+.nav a{
+  display:flex;align-items:center;gap:13px;padding:11px 14px;border-radius:11px;
+  color:#cfc6b3;text-decoration:none;font-size:14.5px;font-weight:500;margin-bottom:2px;
+  transition:.15s;border:1px solid transparent;
+}
+.nav a .ic{width:20px;text-align:center;font-size:16px;opacity:.85}
+.nav a:hover{background:#ffffff10;color:#fff}
+.nav a.active{background:linear-gradient(100deg,var(--gold-deep),var(--gold));color:#241f19;font-weight:600;box-shadow:0 6px 16px rgba(201,162,39,.3)}
+.nav a.active .ic{opacity:1}
+.side-foot{padding:14px 18px;border-top:1px solid #ffffff14;font-size:11.5px;color:#9d937f}
+.side-foot b{color:var(--gold);font-weight:600}
+
+.main{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:18px 30px;background:var(--ivory);border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:30;
+}
+.topbar .title h1{font-size:25px;font-weight:700;color:var(--ink)}
+.topbar .title p{font-size:13px;color:var(--muted);margin-top:1px}
+.topbar-actions{display:flex;gap:10px;align-items:center}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;font-size:20px;color:var(--ink)}
+.content{padding:26px 30px 60px;max-width:1280px;width:100%}
+
+/* ---------- BUTTONS ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border:none;border-radius:11px;
+  padding:11px 18px;font-size:14px;font-weight:600;transition:.15s;white-space:nowrap;
+}
+.btn-gold{background:linear-gradient(100deg,var(--gold-deep),var(--gold));color:#241f19;box-shadow:0 6px 16px rgba(201,162,39,.28)}
+.btn-gold:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#332e27}
+.btn-ghost{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-deep)}
+.btn-wine{background:var(--wine);color:#fff}
+.btn-sm{padding:7px 12px;font-size:12.5px;border-radius:9px}
+.btn-danger{background:var(--red-bg);color:var(--red)}
+.btn-danger:hover{background:var(--red);color:#fff}
+.icon-btn{background:none;border:1px solid var(--line);border-radius:9px;width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;color:var(--muted);font-size:15px}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold-deep)}
+
+/* ---------- CARDS / GRID ---------- */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.card-pad{padding:22px}
+.grid{display:grid;gap:18px}
+.kpis{grid-template-columns:repeat(4,1fr)}
+.kpi{position:relative;overflow:hidden;padding:20px 20px 18px}
+.kpi .k-ic{position:absolute;right:14px;top:14px;font-size:26px;opacity:.18}
+.kpi .k-label{font-size:12.5px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:600}
+.kpi .k-val{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;color:var(--ink);margin-top:6px;line-height:1}
+.kpi .k-sub{font-size:12.5px;color:var(--muted);margin-top:6px}
+.kpi.accent-gold{border-top:3px solid var(--gold)}
+.kpi.accent-green{border-top:3px solid var(--green)}
+.kpi.accent-wine{border-top:3px solid var(--wine)}
+.kpi.accent-blue{border-top:3px solid var(--blue)}
+
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:30px 0 14px}
+.section-head h2{font-size:20px;color:var(--ink);font-weight:700}
+.section-head .line{flex:1;height:1px;background:var(--line);margin:0 4px}
+
+/* ---------- TABLE ---------- */
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;padding:12px 14px;font-size:11.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);font-weight:600;border-bottom:1px solid var(--line)}
+.tbl td{padding:13px 14px;border-bottom:1px solid #f1ece0;vertical-align:middle}
+.tbl tr:last-child td{border-bottom:none}
+.tbl tr:hover td{background:#fbf8f1}
+.tbl .name{font-weight:600;color:var(--ink)}
+.tbl .muted{color:var(--muted);font-size:13px}
+.tbl-wrap{overflow-x:auto}
+
+/* ---------- BADGES ---------- */
+.badge{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:30px;font-size:12px;font-weight:600;white-space:nowrap}
+.b-green{background:var(--green-bg);color:var(--green)}
+.b-blue{background:var(--blue-bg);color:var(--blue)}
+.b-amber{background:var(--amber-bg);color:var(--amber)}
+.b-red{background:var(--red-bg);color:var(--red)}
+.b-gray{background:#efece5;color:var(--muted)}
+.b-gold{background:#f7eecb;color:var(--gold-deep)}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+
+/* ---------- FORMS ---------- */
+.field{margin-bottom:15px}
+.field label{display:block;font-size:12.5px;font-weight:600;color:var(--ink-soft);margin-bottom:6px;letter-spacing:.2px}
+.field .req{color:var(--wine)}
+.input,select.input,textarea.input{
+  width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--text);transition:.15s;
+}
+.input:focus,select.input:focus,textarea.input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,39,.15)}
+textarea.input{resize:vertical;min-height:72px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.hint{font-size:12px;color:var(--muted);margin-top:5px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk{display:flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;cursor:pointer;background:#fff;transition:.12s}
+.chk:hover{border-color:var(--gold)}
+.chk.on{border-color:var(--gold);background:#fdf9ec}
+.chk input{accent-color:var(--gold-deep);width:17px;height:17px}
+.chk .price{margin-left:auto;color:var(--muted);font-size:12.5px;font-weight:600}
+
+/* ---------- MODAL ---------- */
+.overlay{position:fixed;inset:0;background:rgba(28,26,23,.55);backdrop-filter:blur(3px);display:none;align-items:flex-start;justify-content:center;z-index:100;padding:30px 16px;overflow-y:auto}
+.overlay.show{display:flex}
+.modal{background:var(--paper);border-radius:20px;width:100%;max-width:620px;box-shadow:var(--shadow-lg);animation:pop .22s ease;margin:auto}
+.modal.wide{max-width:840px}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;border-bottom:1px solid var(--line)}
+.modal-head h3{font-size:21px;color:var(--ink)}
+.modal-head .close{background:none;border:none;font-size:24px;color:var(--muted);line-height:1;cursor:pointer}
+.modal-body{padding:22px 24px;max-height:70vh;overflow-y:auto}
+.modal-foot{padding:16px 24px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:10px;background:#fdfbf6;border-radius:0 0 20px 20px}
+
+/* ---------- CALENDAR ---------- */
+.cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.cal-head .nav-m{display:flex;align-items:center;gap:10px}
+.cal-head h3{font-size:20px;color:var(--ink);text-transform:capitalize;min-width:190px;text-align:center}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .dow{text-align:center;font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:600;padding:6px 0}
+.cell{min-height:88px;border:1px solid var(--line);border-radius:11px;padding:7px;background:#fff;cursor:pointer;transition:.12s;display:flex;flex-direction:column;gap:4px}
+.cell:hover{border-color:var(--gold);background:#fffdf6}
+.cell.out{background:#faf7f0;opacity:.5}
+.cell.today{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.cell .d{font-size:13px;font-weight:600;color:var(--ink-soft)}
+.cell.today .d{color:var(--gold-deep)}
+.ev{font-size:11px;padding:3px 6px;border-radius:6px;color:#fff;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- MISC ---------- */
+.empty{text-align:center;padding:50px 20px;color:var(--muted)}
+.empty .e-ic{font-size:46px;opacity:.4;margin-bottom:10px}
+.empty p{font-size:14px}
+.pill-tabs{display:inline-flex;background:#f1ece1;border-radius:12px;padding:4px;gap:4px}
+.pill-tabs button{border:none;background:none;padding:8px 16px;border-radius:9px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.pill-tabs button.on{background:#fff;color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.toolbar .grow{flex:1}
+.search{position:relative;min-width:220px;flex:1;max-width:340px}
+.search input{padding-left:38px}
+.search .s-ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.progress{height:8px;background:#eee6d6;border-radius:20px;overflow:hidden}
+.progress > span{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold-deep));border-radius:20px}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.doc-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:.15s}
+.doc-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.doc-thumb{height:130px;background:#f3eee2;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer}
+.doc-thumb img{width:100%;height:100%;object-fit:cover}
+.doc-thumb .pdf-ic{font-size:46px;color:var(--wine)}
+.doc-meta{padding:11px 12px}
+.doc-meta .t{font-weight:600;font-size:13.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.doc-meta .s{font-size:11.5px;color:var(--muted);margin-top:2px}
+.doc-actions{display:flex;border-top:1px solid var(--line)}
+.doc-actions button{flex:1;border:none;background:none;padding:9px;font-size:12.5px;color:var(--muted);font-weight:600}
+.doc-actions button:hover{background:#faf7f0;color:var(--ink)}
+.doc-actions button+button{border-left:1px solid var(--line)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;padding:13px 22px;border-radius:12px;font-size:14px;font-weight:500;box-shadow:var(--shadow-lg);z-index:200;opacity:0;transition:.3s;display:flex;align-items:center;gap:10px}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+.toast .t-ic{color:var(--gold)}
+.warn-box{background:var(--amber-bg);border:1px solid #ecd9a8;border-radius:11px;padding:12px 14px;font-size:13.5px;color:#7a5710;margin-bottom:14px;display:flex;gap:10px}
+.detail-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #f1ece0;font-size:14px}
+.detail-row:last-child{border-bottom:none}
+.detail-row .l{color:var(--muted)}
+.detail-row .v{font-weight:600;color:var(--ink);text-align:right}
+.timeline-item{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid #f1ece0}
+.timeline-item:last-child{border-bottom:none}
+.ti-date{width:64px;flex-shrink:0;text-align:center}
+.ti-date .dd{font-size:22px;font-weight:700;font-family:'Playfair Display',serif;color:var(--gold-deep);line-height:1}
+.ti-date .mm{font-size:11px;text-transform:uppercase;color:var(--muted);letter-spacing:.5px}
+.ti-body{flex:1}
+.ti-body .tt{font-weight:600;color:var(--ink);font-size:14.5px}
+.ti-body .ts{font-size:12.5px;color:var(--muted);margin-top:2px}
+
+@media(max-width:980px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .dash-2{grid-template-columns:1fr !important}
+}
+@media(max-width:760px){
+  .sidebar{position:fixed;left:0;top:0;transform:translateX(-100%);transition:.25s;z-index:90;box-shadow:var(--shadow-lg)}
+  .sidebar.open{transform:none}
+  .menu-btn{display:inline-flex;align-items:center;justify-content:center}
+  .content{padding:18px 16px 60px}
+  .topbar{padding:14px 16px}
+  .topbar .title h1{font-size:21px}
+  .row2,.row3{grid-template-columns:1fr}
+  .checks{grid-template-columns:1fr}
+  .cell{min-height:62px}
+  .nav-backdrop.show{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:80}
+}
+/* ---------- COMMANDE VOCALE ---------- */
+.fab-voice{position:fixed;right:20px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;border:none;
+  background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:#241f19;font-size:25px;
+  box-shadow:0 12px 30px rgba(201,162,39,.45);display:flex;align-items:center;justify-content:center;transition:.15s}
+.fab-voice:hover{transform:translateY(-2px) scale(1.05)}
+.fab-voice.listening{background:linear-gradient(135deg,#d24b5e,var(--wine));color:#fff;animation:vpulse 1.2s infinite}
+@keyframes vpulse{0%{box-shadow:0 0 0 0 rgba(178,58,72,.5)}70%{box-shadow:0 0 0 18px rgba(178,58,72,0)}100%{box-shadow:0 0 0 0 rgba(178,58,72,0)}}
+.voice-sheet{position:fixed;inset:0;z-index:120;background:rgba(28,26,23,.78);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:24px}
+.voice-sheet.show{display:flex}
+.voice-card{background:var(--paper);border-radius:24px;max-width:430px;width:100%;padding:28px 24px;text-align:center;box-shadow:var(--shadow-lg);animation:pop .22s ease}
+.voice-mic{width:92px;height:92px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:40px;background:linear-gradient(135deg,#fdf3d2,#f3e4af);color:var(--gold-deep)}
+.voice-mic.on{background:linear-gradient(135deg,#f7c2cb,#e98a98);color:var(--wine);animation:vpulse 1.2s infinite}
+.voice-status{font-family:'Playfair Display',serif;font-size:20px;color:var(--ink);margin-bottom:4px}
+.voice-transcript{min-height:46px;font-size:16px;color:var(--text);background:#faf7f0;border-radius:12px;padding:12px;margin:14px 0;line-height:1.4}
+.voice-hint{font-size:12px;color:var(--muted);margin-bottom:16px;text-align:left;background:#fdfbf6;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.voice-actions{display:flex;gap:10px;justify-content:center}
+@media print{
+  .sidebar,.topbar,.no-print{display:none !important}
+  .content{padding:0}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="crest">
+        <svg viewBox="0 0 48 48" fill="none">
+          <path d="M6 38h36l-3-19-9 7-6-14-6 14-9-7-3 19z" fill="#C9A227"/>
+          <path d="M6 38h36v4H6z" fill="#A8841B"/>
+          <circle cx="9" cy="17" r="2.6" fill="#E8D7A8"/><circle cx="24" cy="9" r="2.6" fill="#E8D7A8"/><circle cx="39" cy="17" r="2.6" fill="#E8D7A8"/>
+        </svg>
+        <div>
+          <div class="name">Majestic Palace</div>
+          <div class="sub">Colombiers</div>
+        </div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <a data-view="dashboard" class="active"><span class="ic">◆</span> Tableau de bord</a>
+      <a data-view="calendrier"><span class="ic">▦</span> Réservations</a>
+      <a data-view="rdv"><span class="ic">◷</span> Rendez-vous</a>
+      <a data-view="paiements"><span class="ic">€</span> Acomptes & Paiements</a>
+      <a data-view="clients"><span class="ic">♛</span> Fichier clients</a>
+      <a data-view="documents"><span class="ic">▤</span> Documents</a>
+      <a data-view="tarifs"><span class="ic">✦</span> Prestations & Tarifs</a>
+      <a data-view="parametres"><span class="ic">⚙</span> Sauvegarde</a>
+    </nav>
+    <div class="side-foot">
+      2 rue d'Hélios · 34440 Colombiers<br>
+      <b>06 10 60 42 87</b> · @majestic_evenements
+    </div>
+  </aside>
+  <div class="nav-backdrop" id="backdrop"></div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="topbar">
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="menu-btn" id="menuBtn">☰</button>
+        <div class="title" id="pageTitle"><h1>Tableau de bord</h1><p>Vue d'ensemble de l'activité</p></div>
+      </div>
+      <div class="topbar-actions" id="topActions"></div>
+    </div>
+    <div class="content" id="content"></div>
+  </div>
+</div>
+
+<div class="overlay" id="overlay"></div>
+<div class="toast" id="toast"></div>
+
+<!-- COMMANDE VOCALE -->
+<button class="fab-voice no-print" id="fabVoice" title="Commande vocale" onclick="voiceStart()">🎤</button>
+<div class="voice-sheet" id="voiceSheet">
+  <div class="voice-card">
+    <div class="voice-mic on" id="voiceMic">🎤</div>
+    <div class="voice-status" id="voiceStatus">Je vous écoute…</div>
+    <div class="voice-transcript" id="voiceTranscript">…</div>
+    <div class="voice-hint">Exemples : « Réservation mariage le 12 septembre pour 150 invités » · « Rendez-vous essayage samedi » · « Nouveau client Sofia Bennani » · « Acompte de 500 euros » · « Ouvre le calendrier »</div>
+    <div class="voice-actions">
+      <button class="btn btn-ghost" onclick="voiceCancel()">Annuler</button>
+      <button class="btn btn-gold" onclick="voiceStop()">Terminé</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =================================================================
+   MAJESTIC PALACE — Application de gestion (100% local, hors-ligne)
+   Données stockées dans le navigateur (localStorage).
+   ================================================================= */
+
+const STORE_KEY = 'majestic_palace_v1';
+const $ = (s,el=document)=>el.querySelector(s);
+const $$ = (s,el=document)=>[...el.querySelectorAll(s)];
+const uid = ()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const euro = n => new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n||0);
+const euro2 = n => new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR'}).format(n||0);
+const esc = s => (s==null?'':String(s)).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- TYPES & RÉFÉRENTIELS ---------- */
+const EVENT_TYPES = [
+  {k:'mariage',     label:'Mariage',        ic:'💍', color:'#6E1F2E'},
+  {k:'fiancailles', label:'Fiançailles',    ic:'💛', color:'#A8841B'},
+  {k:'henne',       label:'Henné / Negafa', ic:'🌿', color:'#2E7D52'},
+  {k:'babyshower',  label:'Baby shower',    ic:'🍼', color:'#2E5AAC'},
+  {k:'anniversaire',label:'Anniversaire',   ic:'🎂', color:'#B07A12'},
+  {k:'bapteme',     label:'Baptême / Communion', ic:'🕊️', color:'#7A4FB0'},
+  {k:'seminaire',   label:'Séminaire / Pro',ic:'💼', color:'#3A6E7A'},
+  {k:'autre',       label:'Autre',          ic:'✨', color:'#8A8070'},
+];
+const evType = k => EVENT_TYPES.find(t=>t.k===k) || EVENT_TYPES[EVENT_TYPES.length-1];
+
+const STATUTS = {
+  option:   {label:'Option',    cls:'b-amber'},
+  confirme: {label:'Confirmé',  cls:'b-blue'},
+  solde:    {label:'Soldé',     cls:'b-green'},
+  annule:   {label:'Annulé',    cls:'b-gray'},
+};
+const DOC_TYPES = ['Contrat','Devis','Reçu d\'acompte','Facture','Bon de commande','Pièce d\'identité','Photo / Plan de salle','Autre'];
+const MODES_PAIEMENT = ['Espèces','Chèque','Virement','Carte bancaire','Autre'];
+
+/* ---------- ÉTAT ---------- */
+let DB = load();
+let view = 'dashboard';
+let calCursor = new Date();
+
+function load(){
+  try{
+    const d = JSON.parse(localStorage.getItem(STORE_KEY));
+    if(d) return d;
+  }catch(e){}
+  return seed();
+}
+function save(){ try{ localStorage.setItem(STORE_KEY, JSON.stringify(DB)); }catch(e){ toast('⚠️ Stockage plein — exportez une sauvegarde'); } }
+
+function seed(){
+  return {
+    clients:[], reservations:[], rdvs:[], paiements:[], documents:[],
+    prestations:[
+      {id:uid(),nom:'Location de la salle (forfait journée)',cat:'Salle',prix:1800,unite:'forfait'},
+      {id:uid(),nom:'Location salle — week-end (2 jours)',cat:'Salle',prix:3000,unite:'forfait'},
+      {id:uid(),nom:'Décoration complète de la salle',cat:'Décoration',prix:1200,unite:'forfait'},
+      {id:uid(),nom:'Décoration de table',cat:'Décoration',prix:18,unite:'par table'},
+      {id:uid(),nom:'Negafa (mise en beauté & tenues)',cat:'Negafa',prix:900,unite:'forfait'},
+      {id:uid(),nom:'Location robe / caftan invité(e)',cat:'Location robes',prix:120,unite:'par tenue'},
+      {id:uid(),nom:'Traiteur — menu complet',cat:'Traiteur',prix:45,unite:'par personne'},
+      {id:uid(),nom:'Cocktail / vin d\'honneur',cat:'Traiteur',prix:15,unite:'par personne'},
+      {id:uid(),nom:'Sonorisation & éclairage',cat:'Animation',prix:600,unite:'forfait'},
+      {id:uid(),nom:'DJ',cat:'Animation',prix:700,unite:'forfait'},
+      {id:uid(),nom:'Service & nettoyage',cat:'Service',prix:400,unite:'forfait'},
+    ],
+  };
+}
+
+/* ---------- HELPERS DONNÉES ---------- */
+const clientById = id => DB.clients.find(c=>c.id===id);
+const clientName = id => { const c=clientById(id); return c? `${c.prenom?c.prenom+' ':''}${c.nom}`.trim() : '—'; };
+const resaById = id => DB.reservations.find(r=>r.id===id);
+const paiementsOf = rid => DB.paiements.filter(p=>p.reservationId===rid);
+const totalPaye = rid => paiementsOf(rid).reduce((s,p)=> s + (p.sens==='remboursement'? -p.montant : p.montant), 0);
+const resteAPayer = r => Math.max(0,(r.montantTotal||0) - totalPaye(r.id));
+const fmtDate = d => d? new Date(d+'T00:00:00').toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short',year:'numeric'}) : '—';
+const fmtDateShort = d => d? new Date(d+'T00:00:00').toLocaleDateString('fr-FR',{day:'2-digit',month:'2-digit',year:'numeric'}) : '—';
+const todayStr = ()=> new Date().toISOString().slice(0,10);
+
+/* =================================================================
+   NAVIGATION
+   ================================================================= */
+const PAGES = {
+  dashboard:{t:'Tableau de bord',s:'Vue d\'ensemble de l\'activité'},
+  calendrier:{t:'Réservations',s:'Calendrier & contrats événementiels'},
+  rdv:{t:'Rendez-vous',s:'Visites, essayages, dégustations, signatures'},
+  paiements:{t:'Acomptes & Paiements',s:'Suivi des encaissements et du reste dû'},
+  clients:{t:'Fichier clients',s:'Coordonnées et historique'},
+  documents:{t:'Documents',s:'Contrats, devis, reçus — numérisés'},
+  tarifs:{t:'Prestations & Tarifs',s:'Catalogue de la salle'},
+  parametres:{t:'Sauvegarde & données',s:'Exporter / importer vos données'},
+};
+function go(v){
+  view=v;
+  $$('#nav a').forEach(a=>a.classList.toggle('active',a.dataset.view===v));
+  $('#pageTitle').innerHTML = `<h1>${PAGES[v].t}</h1><p>${PAGES[v].s}</p>`;
+  closeSidebar();
+  render();
+}
+$('#nav').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();go(a.dataset.view);}});
+$('#menuBtn').onclick=()=>{ $('#sidebar').classList.toggle('open'); $('#backdrop').classList.toggle('show'); };
+$('#backdrop').onclick=closeSidebar;
+function closeSidebar(){ $('#sidebar').classList.remove('open'); $('#backdrop').classList.remove('show'); }
+
+/* =================================================================
+   RENDER PRINCIPAL
+   ================================================================= */
+function render(){
+  const c = $('#content');
+  $('#topActions').innerHTML = topActionsFor(view);
+  if(view==='dashboard')      c.innerHTML = viewDashboard();
+  else if(view==='calendrier')c.innerHTML = viewCalendrier();
+  else if(view==='rdv')       c.innerHTML = viewRdv();
+  else if(view==='paiements') c.innerHTML = viewPaiements();
+  else if(view==='clients')   c.innerHTML = viewClients();
+  else if(view==='documents') c.innerHTML = viewDocuments();
+  else if(view==='tarifs')    c.innerHTML = viewTarifs();
+  else if(view==='parametres')c.innerHTML = viewParametres();
+  bindActions();
+}
+function topActionsFor(v){
+  if(v==='calendrier') return `<button class="btn btn-gold" onclick="openResa()">＋ Nouvelle réservation</button>`;
+  if(v==='rdv')        return `<button class="btn btn-gold" onclick="openRdv()">＋ Nouveau rendez-vous</button>`;
+  if(v==='clients')    return `<button class="btn btn-gold" onclick="openClient()">＋ Nouveau client</button>`;
+  if(v==='documents')  return `<button class="btn btn-gold" onclick="openDoc()">📷 Scanner / Ajouter</button>`;
+  if(v==='tarifs')     return `<button class="btn btn-gold" onclick="openPresta()">＋ Nouvelle prestation</button>`;
+  if(v==='paiements')  return `<button class="btn btn-gold" onclick="openPaiement()">＋ Enregistrer un paiement</button>`;
+  return '';
+}
+
+/* =================================================================
+   1. TABLEAU DE BORD
+   ================================================================= */
+function viewDashboard(){
+  const now = new Date(), tStr = todayStr();
+  const upcoming = DB.reservations.filter(r=>r.statut!=='annule' && r.date>=tStr).sort((a,b)=>a.date.localeCompare(b.date));
+  const moisStr = `${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}`;
+  const moisResa = DB.reservations.filter(r=>r.statut!=='annule' && (r.date||'').startsWith(moisStr));
+  const caPrev = DB.reservations.filter(r=>r.statut!=='annule').reduce((s,r)=>s+(r.montantTotal||0),0);
+  const encaisse = DB.paiements.reduce((s,p)=>s+(p.sens==='remboursement'?-p.montant:p.montant),0);
+  const restantDu = DB.reservations.filter(r=>r.statut!=='annule').reduce((s,r)=>s+resteAPayer(r),0);
+  const rdvUpcoming = DB.rdvs.filter(r=>r.date>=tStr).sort((a,b)=>(a.date+a.heure).localeCompare(b.date+b.heure));
+
+  return `
+  <div class="grid kpis">
+    <div class="card kpi accent-gold"><span class="k-ic">▦</span>
+      <div class="k-label">Réservations à venir</div><div class="k-val">${upcoming.length}</div>
+      <div class="k-sub">${moisResa.length} ce mois-ci</div></div>
+    <div class="card kpi accent-green"><span class="k-ic">€</span>
+      <div class="k-label">Encaissé (acomptes)</div><div class="k-val">${euro(encaisse)}</div>
+      <div class="k-sub">sur ${euro(caPrev)} prévisionnel</div></div>
+    <div class="card kpi accent-wine"><span class="k-ic">⏳</span>
+      <div class="k-label">Reste à encaisser</div><div class="k-val">${euro(restantDu)}</div>
+      <div class="k-sub">tous contrats actifs</div></div>
+    <div class="card kpi accent-blue"><span class="k-ic">♛</span>
+      <div class="k-label">Clients</div><div class="k-val">${DB.clients.length}</div>
+      <div class="k-sub">${DB.documents.length} documents archivés</div></div>
+  </div>
+
+  <div class="grid dash-2" style="grid-template-columns:1.4fr 1fr;margin-top:22px">
+    <div class="card card-pad">
+      <div class="section-head" style="margin:0 0 8px"><h2>Prochains événements</h2><span class="line"></span>
+        <button class="btn btn-ghost btn-sm" onclick="go('calendrier')">Voir le calendrier</button></div>
+      ${upcoming.length? `<div>${upcoming.slice(0,6).map(r=>{
+        const t=evType(r.type), d=new Date(r.date+'T00:00:00');
+        return `<div class="timeline-item" onclick="resaDetail('${r.id}')" style="cursor:pointer">
+          <div class="ti-date"><div class="dd">${d.getDate()}</div><div class="mm">${d.toLocaleDateString('fr-FR',{month:'short'})}</div></div>
+          <div class="ti-body"><div class="tt">${t.ic} ${esc(r.titre||t.label)}</div>
+            <div class="ts">${esc(clientName(r.clientId))} · ${r.invites||'—'} invités · ${euro(r.montantTotal)}</div></div>
+          <div>${statutBadge(r.statut)}</div></div>`;}).join('')}</div>`
+        : emptyState('▦','Aucun événement à venir','Créez votre première réservation')}
+    </div>
+    <div class="card card-pad">
+      <div class="section-head" style="margin:0 0 8px"><h2>Prochains RDV</h2><span class="line"></span></div>
+      ${rdvUpcoming.length? rdvUpcoming.slice(0,6).map(r=>`
+        <div class="timeline-item">
+          <div class="ti-date"><div class="dd">${new Date(r.date+'T00:00:00').getDate()}</div>
+            <div class="mm">${new Date(r.date+'T00:00:00').toLocaleDateString('fr-FR',{month:'short'})}</div></div>
+          <div class="ti-body"><div class="tt">${esc(r.objet)}</div>
+            <div class="ts">${r.heure||''} · ${esc(clientName(r.clientId))}</div></div>
+        </div>`).join('')
+        : emptyState('◷','Aucun rendez-vous','Planifiez une visite ou un essayage')}
+    </div>
+  </div>`;
+}
+
+/* =================================================================
+   2. RÉSERVATIONS + CALENDRIER
+   ================================================================= */
+function viewCalendrier(){
+  const y=calCursor.getFullYear(), m=calCursor.getMonth();
+  const first=new Date(y,m,1), startDow=(first.getDay()+6)%7; // lundi=0
+  const days=new Date(y,m+1,0).getDate();
+  const tStr=todayStr();
+  let cells='';
+  for(let i=0;i<startDow;i++){const pd=new Date(y,m,-startDow+i+1);cells+=cell(pd,true);}
+  for(let d=1;d<=days;d++){cells+=cell(new Date(y,m,d),false);}
+  const totalCells=startDow+days, trailing=(7-(totalCells%7))%7;
+  for(let i=1;i<=trailing;i++){cells+=cell(new Date(y,m+1,i),true);}
+
+  function cell(dateObj,out){
+    const ds=dateObj.toISOString().slice(0,10);
+    const evs=DB.reservations.filter(r=>r.date===ds && r.statut!=='annule');
+    const isToday=ds===tStr;
+    return `<div class="cell ${out?'out':''} ${isToday?'today':''}" onclick="dayClick('${ds}')">
+      <div class="d">${dateObj.getDate()}</div>
+      ${evs.slice(0,3).map(r=>{const t=evType(r.type);return `<div class="ev" style="background:${t.color}" title="${esc(r.titre||t.label)}">${t.ic} ${esc(r.titre||t.label)}</div>`;}).join('')}
+      ${evs.length>3?`<div style="font-size:10px;color:var(--muted)">+${evs.length-3}</div>`:''}
+    </div>`;
+  }
+
+  const list = DB.reservations.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  return `
+  <div class="card card-pad">
+    <div class="cal-head">
+      <div class="nav-m">
+        <button class="icon-btn" onclick="calMove(-1)">‹</button>
+        <h3>${calCursor.toLocaleDateString('fr-FR',{month:'long',year:'numeric'})}</h3>
+        <button class="icon-btn" onclick="calMove(1)">›</button>
+      </div>
+      <button class="btn btn-ghost btn-sm" onclick="calToday()">Aujourd'hui</button>
+    </div>
+    <div class="cal">
+      ${['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'].map(d=>`<div class="dow">${d}</div>`).join('')}
+      ${cells}
+    </div>
+    <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:8px">
+      ${EVENT_TYPES.map(t=>`<span style="display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)"><span class="dot" style="background:${t.color}"></span>${t.label}</span>`).join('')}
+    </div>
+  </div>
+
+  <div class="section-head"><h2>Toutes les réservations</h2><span class="line"></span></div>
+  ${list.length? `<div class="card tbl-wrap"><table class="tbl">
+    <thead><tr><th>Date</th><th>Événement</th><th>Client</th><th>Invités</th><th>Montant</th><th>Reste dû</th><th>Statut</th><th></th></tr></thead>
+    <tbody>${list.map(r=>{const t=evType(r.type);return `<tr onclick="resaDetail('${r.id}')" style="cursor:pointer">
+      <td><span class="name">${fmtDateShort(r.date)}</span><div class="muted">${r.heureDebut||''}${r.heureFin?'–'+r.heureFin:''}</div></td>
+      <td>${t.ic} ${esc(r.titre||t.label)}</td>
+      <td>${esc(clientName(r.clientId))}</td>
+      <td>${r.invites||'—'}</td>
+      <td class="name">${euro(r.montantTotal)}</td>
+      <td>${resteAPayer(r)>0?`<span style="color:var(--wine);font-weight:600">${euro(resteAPayer(r))}</span>`:'<span class="badge b-green">Soldé</span>'}</td>
+      <td>${statutBadge(r.statut)}</td>
+      <td onclick="event.stopPropagation()"><button class="icon-btn" onclick="openResa('${r.id}')">✎</button></td>
+    </tr>`;}).join('')}</tbody></table></div>`
+    : `<div class="card">${emptyState('▦','Aucune réservation','Cliquez sur « Nouvelle réservation » ou sur un jour du calendrier')}</div>`}
+  `;
+}
+window.calMove=n=>{calCursor.setMonth(calCursor.getMonth()+n);render();};
+window.calToday=()=>{calCursor=new Date();render();};
+window.dayClick=ds=>{
+  const evs=DB.reservations.filter(r=>r.date===ds && r.statut!=='annule');
+  if(evs.length===1){resaDetail(evs[0].id);return;}
+  if(evs.length>1){ // mini-liste
+    modal(`Réservations du ${fmtDateShort(ds)}`, evs.map(r=>{const t=evType(r.type);
+      return `<div class="timeline-item" style="cursor:pointer" onclick="closeModal();resaDetail('${r.id}')">
+        <div class="ti-body"><div class="tt">${t.ic} ${esc(r.titre||t.label)}</div>
+        <div class="ts">${esc(clientName(r.clientId))} · ${euro(r.montantTotal)}</div></div>${statutBadge(r.statut)}</div>`;}).join(''),
+      `<button class="btn btn-gold" onclick="closeModal();openResa(null,'${ds}')">＋ Ajouter ce jour</button>`);
+    return;
+  }
+  openResa(null,ds);
+};
+
+function statutBadge(s){const o=STATUTS[s]||STATUTS.option;return `<span class="badge ${o.cls}">${o.label}</span>`;}
+
+/* ---------- Détail réservation ---------- */
+window.resaDetail=id=>{
+  const r=resaById(id); if(!r)return; const t=evType(r.type);
+  const pays=paiementsOf(id).sort((a,b)=>(a.date||'').localeCompare(b.date||''));
+  const reste=resteAPayer(r);
+  const docs=DB.documents.filter(d=>d.reservationId===id);
+  const body=`
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+      <span style="font-size:34px">${t.ic}</span>
+      <div><div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--ink)">${esc(r.titre||t.label)}</div>
+      <div style="color:var(--muted);font-size:13px">${t.label} · ${statutBadgeText(r.statut)}</div></div>
+    </div>
+    <div class="detail-row"><span class="l">Client</span><span class="v">${esc(clientName(r.clientId))}</span></div>
+    <div class="detail-row"><span class="l">Date</span><span class="v">${fmtDate(r.date)}</span></div>
+    <div class="detail-row"><span class="l">Horaire</span><span class="v">${r.heureDebut||'—'}${r.heureFin?' → '+r.heureFin:''}</span></div>
+    <div class="detail-row"><span class="l">Invités</span><span class="v">${r.invites||'—'}</span></div>
+    <div class="detail-row"><span class="l">Prestations</span><span class="v" style="max-width:60%">${(r.prestations&&r.prestations.length)?r.prestations.map(p=>esc(p.nom)).join(', '):'—'}</span></div>
+    <div class="detail-row"><span class="l">Montant total</span><span class="v">${euro2(r.montantTotal)}</span></div>
+    <div class="detail-row"><span class="l">Déjà payé</span><span class="v" style="color:var(--green)">${euro2(totalPaye(id))}</span></div>
+    <div class="detail-row"><span class="l">Reste à payer</span><span class="v" style="color:${reste>0?'var(--wine)':'var(--green)'}">${euro2(reste)}</span></div>
+    <div style="margin:10px 0 16px"><div class="progress"><span style="width:${r.montantTotal?Math.min(100,totalPaye(id)/r.montantTotal*100):0}%"></span></div></div>
+    ${r.notes?`<div class="detail-row"><span class="l">Notes</span><span class="v" style="max-width:60%;font-weight:400">${esc(r.notes)}</span></div>`:''}
+
+    <div class="section-head" style="margin:18px 0 8px"><h2 style="font-size:16px">Paiements</h2><span class="line"></span>
+      <button class="btn btn-ghost btn-sm" onclick="closeModal();openPaiement(null,'${id}')">＋ Ajouter</button></div>
+    ${pays.length? pays.map(p=>`<div class="detail-row"><span class="l">${fmtDateShort(p.date)} · ${esc(p.mode||'')} ${p.sens==='remboursement'?'<span class="badge b-red">remb.</span>':''}</span>
+      <span class="v" style="color:${p.sens==='remboursement'?'var(--red)':'var(--green)'}">${p.sens==='remboursement'?'-':''}${euro2(p.montant)}</span></div>`).join('')
+      : '<p class="muted" style="font-size:13px;color:var(--muted)">Aucun paiement enregistré.</p>'}
+
+    ${docs.length?`<div class="section-head" style="margin:18px 0 8px"><h2 style="font-size:16px">Documents liés</h2><span class="line"></span></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">${docs.map(d=>`<span class="badge b-gold" style="cursor:pointer" onclick="closeModal();viewDoc('${d.id}')">▤ ${esc(d.type)}</span>`).join('')}</div>`:''}
+  `;
+  const foot=`<button class="btn btn-danger btn-sm" onclick="delResa('${id}')">Supprimer</button>
+    <button class="btn btn-ghost" onclick="closeModal();openDoc('${r.clientId||''}','${id}')">📷 Scanner un doc</button>
+    <button class="btn btn-gold" onclick="closeModal();openResa('${id}')">Modifier</button>`;
+  modal('Détail de la réservation', body, foot, true);
+};
+function statutBadgeText(s){const o=STATUTS[s]||STATUTS.option;return o.label;}
+window.delResa=id=>{ if(!confirm('Supprimer définitivement cette réservation ?'))return;
+  DB.reservations=DB.reservations.filter(r=>r.id!==id);
+  DB.paiements=DB.paiements.filter(p=>p.reservationId!==id);
+  save();closeModal();render();toast('Réservation supprimée'); };
+
+/* ---------- Formulaire réservation ---------- */
+window.openResa=(id=null,presetDate=null)=>{
+  const r = id? resaById(id) : {id:null,type:'mariage',statut:'option',prestations:[],date:presetDate||''};
+  const clientOpts = DB.clients.map(c=>`<option value="${c.id}" ${r.clientId===c.id?'selected':''}>${esc(clientName(c.id))}</option>`).join('');
+  const body=`
+    <div class="field"><label>Titre de l'événement</label>
+      <input class="input" id="r_titre" placeholder="Ex : Mariage Sofia & Karim" value="${esc(r.titre||'')}"></div>
+    <div class="row2">
+      <div class="field"><label>Type <span class="req">*</span></label>
+        <select class="input" id="r_type">${EVENT_TYPES.map(t=>`<option value="${t.k}" ${r.type===t.k?'selected':''}>${t.ic} ${t.label}</option>`).join('')}</select></div>
+      <div class="field"><label>Statut</label>
+        <select class="input" id="r_statut">${Object.entries(STATUTS).map(([k,v])=>`<option value="${k}" ${r.statut===k?'selected':''}>${v.label}</option>`).join('')}</select></div>
+    </div>
+    <div class="field"><label>Client</label>
+      <select class="input" id="r_client"><option value="">— Aucun / à créer —</option>${clientOpts}</select>
+      <div class="hint">Astuce : créez d'abord le client dans « Fichier clients ».</div></div>
+    <div class="row3">
+      <div class="field"><label>Date <span class="req">*</span></label><input type="date" class="input" id="r_date" value="${r.date||''}"></div>
+      <div class="field"><label>Début</label><input type="time" class="input" id="r_hd" value="${r.heureDebut||''}"></div>
+      <div class="field"><label>Fin</label><input type="time" class="input" id="r_hf" value="${r.heureFin||''}"></div>
+    </div>
+    <div class="field"><label>Nombre d'invités</label><input type="number" min="0" class="input" id="r_inv" value="${r.invites||''}"></div>
+
+    <div class="field"><label>Prestations incluses</label>
+      <div class="checks" id="r_presta">${DB.prestations.map(p=>{
+        const on=(r.prestations||[]).some(x=>x.id===p.id);
+        return `<label class="chk ${on?'on':''}"><input type="checkbox" value="${p.id}" ${on?'checked':''} onchange="this.closest('.chk').classList.toggle('on',this.checked)">
+          <span>${esc(p.nom)}</span><span class="price">${euro(p.prix)}${p.unite!=='forfait'?'/'+p.unite.replace('par ',''):''}</span></label>`;}).join('')}</div></div>
+
+    <div class="field"><label>Montant total du contrat (€) <span class="req">*</span></label>
+      <input type="number" min="0" step="10" class="input" id="r_montant" value="${r.montantTotal||''}" placeholder="Saisie libre ou calculée">
+      <div class="hint"><a href="#" onclick="calcMontant();return false" style="color:var(--gold-deep);font-weight:600">↻ Calculer depuis les prestations cochées</a> (forfaits + ×invités)</div></div>
+    <div class="field"><label>Notes</label><textarea class="input" id="r_notes" placeholder="Acompte demandé, options, régime alimentaire, déco souhaitée…">${esc(r.notes||'')}</textarea></div>
+  `;
+  modal(id?'Modifier la réservation':'Nouvelle réservation', body,
+    `<button class="btn btn-ghost" onclick="closeModal()">Annuler</button><button class="btn btn-gold" onclick="saveResa('${id||''}')">Enregistrer</button>`, true);
+};
+window.calcMontant=()=>{
+  const checked=$$('#r_presta input:checked').map(i=>i.value);
+  const inv=parseInt($('#r_inv').value)||0;
+  let total=0;
+  checked.forEach(id=>{const p=DB.prestations.find(x=>x.id===id);if(!p)return;
+    if(p.unite==='par personne') total+=p.prix*inv;
+    else if(p.unite==='par table') total+=p.prix*Math.ceil(inv/10);
+    else total+=p.prix;});
+  $('#r_montant').value=total;
+  toast('Montant calculé : '+euro(total));
+};
+window.saveResa=id=>{
+  const date=$('#r_date').value, montant=parseFloat($('#r_montant').value)||0;
+  if(!date){toast('⚠️ Indiquez une date');return;}
+  // détection de conflit (même jour, autre réservation non annulée)
+  const conflit=DB.reservations.find(r=>r.id!==id && r.date===date && r.statut!=='annule');
+  if(conflit && !window._resaConfirmConflit){
+    if(!confirm(`⚠️ Une autre réservation existe déjà le ${fmtDateShort(date)} (« ${conflit.titre||evType(conflit.type).label} »).\n\nConfirmer quand même cette réservation ?`)) return;
+  }
+  const presta=$$('#r_presta input:checked').map(i=>{const p=DB.prestations.find(x=>x.id===i.value);return {id:p.id,nom:p.nom,prix:p.prix,unite:p.unite};});
+  const data={
+    titre:$('#r_titre').value.trim(), type:$('#r_type').value, statut:$('#r_statut').value,
+    clientId:$('#r_client').value||null, date, heureDebut:$('#r_hd').value, heureFin:$('#r_hf').value,
+    invites:parseInt($('#r_inv').value)||null, prestations:presta, montantTotal:montant, notes:$('#r_notes').value.trim(),
+  };
+  if(id){Object.assign(resaById(id),data);} else {DB.reservations.push({id:uid(),createdAt:Date.now(),...data});}
+  save();closeModal();render();toast('✓ Réservation enregistrée');
+};
+
+/* =================================================================
+   3. RENDEZ-VOUS
+   ================================================================= */
+function viewRdv(){
+  const tStr=todayStr();
+  const list=DB.rdvs.slice().sort((a,b)=>(a.date+a.heure).localeCompare(b.date+b.heure));
+  const aVenir=list.filter(r=>r.date>=tStr), passes=list.filter(r=>r.date<tStr).reverse();
+  const renderItem=r=>`<tr>
+    <td><span class="name">${fmtDateShort(r.date)}</span><div class="muted">${r.heure||''}</div></td>
+    <td class="name">${esc(r.objet)}</td>
+    <td>${esc(clientName(r.clientId))}</td>
+    <td class="muted">${esc(r.lieu||'Salle Majestic')}</td>
+    <td class="muted">${esc(r.notes||'')}</td>
+    <td style="text-align:right;white-space:nowrap">
+      <button class="icon-btn" onclick="openRdv('${r.id}')">✎</button>
+      <button class="icon-btn" onclick="delRdv('${r.id}')">🗑</button></td></tr>`;
+  return `
+  ${aVenir.length?`<div class="section-head" style="margin-top:0"><h2>À venir</h2><span class="line"></span></div>
+  <div class="card tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Objet</th><th>Client</th><th>Lieu</th><th>Notes</th><th></th></tr></thead>
+  <tbody>${aVenir.map(renderItem).join('')}</tbody></table></div>`:`<div class="card">${emptyState('◷','Aucun rendez-vous à venir','Planifiez une visite, un essayage ou une dégustation')}</div>`}
+  ${passes.length?`<div class="section-head"><h2>Passés</h2><span class="line"></span></div>
+  <div class="card tbl-wrap"><table class="tbl"><thead><tr><th>Date</th><th>Objet</th><th>Client</th><th>Lieu</th><th>Notes</th><th></th></tr></thead>
+  <tbody>${passes.map(renderItem).join('')}</tbody></table></div>`:''}`;
+}
+window.openRdv=(id=null)=>{
+  const r=id?DB.rdvs.find(x=>x.id===id):{id:null,date:todayStr()};
+  const clientOpts=DB.clients.map(c=>`<option value="${c.id}" ${r.clientId===c.id?'selected':''}>${esc(clientName(c.id))}</option>`).join('');
+  const body=`
+    <div class="field"><label>Objet du rendez-vous <span class="req">*</span></label>
+      <select class="input" id="rv_objet">${['Visite de la salle','Essayage robe / negafa','Dégustation traiteur','Signature du contrat','Versement d\'acompte','Point organisation','Autre'].map(o=>`<option ${r.objet===o?'selected':''}>${o}</option>`).join('')}</select></div>
+    <div class="field"><label>Client</label><select class="input" id="rv_client"><option value="">—</option>${clientOpts}</select></div>
+    <div class="row2">
+      <div class="field"><label>Date <span class="req">*</span></label><input type="date" class="input" id="rv_date" value="${r.date||''}"></div>
+      <div class="field"><label>Heure</label><input type="time" class="input" id="rv_heure" value="${r.heure||''}"></div></div>
+    <div class="field"><label>Lieu</label><input class="input" id="rv_lieu" value="${esc(r.lieu||'Salle Majestic Palace')}"></div>
+    <div class="field"><label>Notes</label><textarea class="input" id="rv_notes">${esc(r.notes||'')}</textarea></div>`;
+  modal(id?'Modifier le rendez-vous':'Nouveau rendez-vous',body,
+    `<button class="btn btn-ghost" onclick="closeModal()">Annuler</button><button class="btn btn-gold" onclick="saveRdv('${id||''}')">Enregistrer</button>`);
+};
+window.saveRdv=id=>{
+  if(!$('#rv_date').value){toast('⚠️ Indiquez une date');return;}
+  const data={objet:$('#rv_objet').value,clientId:$('#rv_client').value||null,date:$('#rv_date').value,heure:$('#rv_heure').value,lieu:$('#rv_lieu').value.trim(),notes:$('#rv_notes').value.trim()};
+  if(id){Object.assign(DB.rdvs.find(x=>x.id===id),data);}else{DB.rdvs.push({id:uid(),...data});}
+  save();closeModal();render();toast('✓ Rendez-vous enregistré');
+};
+window.delRdv=id=>{if(!confirm('Supprimer ce rendez-vous ?'))return;DB.rdvs=DB.rdvs.filter(x=>x.id!==id);save();render();toast('Rendez-vous supprimé');};
+
+/* =================================================================
+   4. ACOMPTES & PAIEMENTS
+   ================================================================= */
+function viewPaiements(){
+  const actives=DB.reservations.filter(r=>r.statut!=='annule').sort((a,b)=>(a.date||'').localeCompare(b.date||''));
+  const totalDu=actives.reduce((s,r)=>s+resteAPayer(r),0);
+  const totalEnc=DB.paiements.reduce((s,p)=>s+(p.sens==='remboursement'?-p.montant:p.montant),0);
+  const allPay=DB.paiements.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  return `
+  <div class="grid kpis" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card kpi accent-green"><div class="k-label">Total encaissé</div><div class="k-val">${euro(totalEnc)}</div></div>
+    <div class="card kpi accent-wine"><div class="k-label">Reste à encaisser</div><div class="k-val">${euro(totalDu)}</div></div>
+    <div class="card kpi accent-gold"><div class="k-label">Paiements enregistrés</div><div class="k-val">${DB.paiements.length}</div></div>
+  </div>
+
+  <div class="section-head"><h2>Suivi par contrat</h2><span class="line"></span></div>
+  ${actives.length?`<div class="card tbl-wrap"><table class="tbl">
+    <thead><tr><th>Date évén.</th><th>Événement</th><th>Client</th><th>Total</th><th>Payé</th><th>Reste</th><th>Avancement</th><th></th></tr></thead>
+    <tbody>${actives.map(r=>{const t=evType(r.type),paye=totalPaye(r.id),reste=resteAPayer(r),pct=r.montantTotal?Math.min(100,paye/r.montantTotal*100):0;
+      return `<tr><td>${fmtDateShort(r.date)}</td><td>${t.ic} ${esc(r.titre||t.label)}</td><td>${esc(clientName(r.clientId))}</td>
+        <td class="name">${euro(r.montantTotal)}</td><td style="color:var(--green);font-weight:600">${euro(paye)}</td>
+        <td style="color:${reste>0?'var(--wine)':'var(--green)'};font-weight:600">${reste>0?euro(reste):'Soldé'}</td>
+        <td style="min-width:120px"><div class="progress"><span style="width:${pct}%"></span></div></td>
+        <td><button class="btn btn-gold btn-sm" onclick="openPaiement(null,'${r.id}')">＋ Paiement</button></td></tr>`;}).join('')}</tbody></table></div>`
+    :`<div class="card">${emptyState('€','Aucun contrat actif','Les réservations apparaîtront ici')}</div>`}
+
+  <div class="section-head"><h2>Historique des paiements</h2><span class="line"></span></div>
+  ${allPay.length?`<div class="card tbl-wrap"><table class="tbl">
+    <thead><tr><th>Date</th><th>Contrat</th><th>Type</th><th>Mode</th><th>Montant</th><th></th></tr></thead>
+    <tbody>${allPay.map(p=>{const r=resaById(p.reservationId);return `<tr>
+      <td>${fmtDateShort(p.date)}</td><td>${r?esc(r.titre||evType(r.type).label):'—'}</td>
+      <td>${p.sens==='remboursement'?'<span class="badge b-red">Remboursement</span>':'<span class="badge b-green">'+esc(p.nature||'Acompte')+'</span>'}</td>
+      <td class="muted">${esc(p.mode||'')}</td>
+      <td class="name" style="color:${p.sens==='remboursement'?'var(--red)':'var(--ink)'}">${p.sens==='remboursement'?'-':''}${euro2(p.montant)}</td>
+      <td><button class="icon-btn" onclick="delPaiement('${p.id}')">🗑</button></td></tr>`;}).join('')}</tbody></table></div>`
+    :`<div class="card">${emptyState('€','Aucun paiement','Enregistrez un acompte pour démarrer')}</div>`}`;
+}
+window.openPaiement=(id=null,resaId=null)=>{
+  const resaOpts=DB.reservations.filter(r=>r.statut!=='annule').map(r=>`<option value="${r.id}" ${resaId===r.id?'selected':''}>${fmtDateShort(r.date)} · ${esc(r.titre||evType(r.type).label)} (${esc(clientName(r.clientId))})</option>`).join('');
+  const body=`
+    <div class="field"><label>Contrat / Réservation <span class="req">*</span></label>
+      <select class="input" id="p_resa">${resaOpts||'<option value="">Aucune réservation</option>'}</select></div>
+    <div class="row2">
+      <div class="field"><label>Montant (€) <span class="req">*</span></label><input type="number" min="0" step="10" class="input" id="p_montant"></div>
+      <div class="field"><label>Date</label><input type="date" class="input" id="p_date" value="${todayStr()}"></div></div>
+    <div class="row2">
+      <div class="field"><label>Nature</label><select class="input" id="p_nature"><option>Acompte</option><option>2e acompte</option><option>Solde</option><option>Caution</option></select></div>
+      <div class="field"><label>Mode</label><select class="input" id="p_mode">${MODES_PAIEMENT.map(m=>`<option>${m}</option>`).join('')}</select></div></div>
+    <div class="field"><label>Sens</label><select class="input" id="p_sens"><option value="entree">Encaissement (entrée)</option><option value="remboursement">Remboursement (sortie)</option></select></div>
+    <div class="field"><label>Note</label><input class="input" id="p_note" placeholder="Réf. chèque, banque…"></div>`;
+  modal('Enregistrer un paiement',body,
+    `<button class="btn btn-ghost" onclick="closeModal()">Annuler</button><button class="btn btn-gold" onclick="savePaiement()">Enregistrer</button>`);
+};
+window.savePaiement=()=>{
+  const resaId=$('#p_resa').value, montant=parseFloat($('#p_montant').value);
+  if(!resaId){toast('⚠️ Sélectionnez un contrat');return;}
+  if(!montant||montant<=0){toast('⚠️ Montant invalide');return;}
+  DB.paiements.push({id:uid(),reservationId:resaId,montant,date:$('#p_date').value,nature:$('#p_nature').value,mode:$('#p_mode').value,sens:$('#p_sens').value,note:$('#p_note').value.trim()});
+  // auto-solde
+  const r=resaById(resaId); if(r && resteAPayer(r)<=0 && r.statut!=='annule') r.statut='solde';
+  save();closeModal();render();toast('✓ Paiement enregistré');
+};
+window.delPaiement=id=>{if(!confirm('Supprimer ce paiement ?'))return;DB.paiements=DB.paiements.filter(p=>p.id!==id);save();render();toast('Paiement supprimé');};
+
+/* =================================================================
+   5. FICHIER CLIENTS
+   ================================================================= */
+function viewClients(){
+  const list=DB.clients.slice().sort((a,b)=>(a.nom||'').localeCompare(b.nom||''));
+  return `
+  <div class="toolbar">
+    <div class="search"><span class="s-ic">🔍</span><input class="input" id="cliSearch" placeholder="Rechercher un client…" oninput="filterClients(this.value)"></div>
+  </div>
+  <div id="cliList">${clientsTable(list)}</div>`;
+}
+function clientsTable(list){
+  if(!list.length) return `<div class="card">${emptyState('♛','Aucun client','Ajoutez votre premier client')}</div>`;
+  return `<div class="card tbl-wrap"><table class="tbl">
+    <thead><tr><th>Nom</th><th>Téléphone</th><th>Email</th><th>Événements</th><th>CA</th><th></th></tr></thead>
+    <tbody>${list.map(c=>{const resas=DB.reservations.filter(r=>r.clientId===c.id);const ca=resas.reduce((s,r)=>s+(r.montantTotal||0),0);
+      return `<tr onclick="clientDetail('${c.id}')" style="cursor:pointer">
+        <td><span class="name">${esc(clientName(c.id))}</span>${c.ville?`<div class="muted">${esc(c.ville)}</div>`:''}</td>
+        <td>${c.tel?`<a href="tel:${esc(c.tel)}" onclick="event.stopPropagation()" style="color:var(--ink);text-decoration:none">${esc(c.tel)}</a>`:'—'}</td>
+        <td class="muted">${esc(c.email||'—')}</td>
+        <td>${resas.length}</td><td class="name">${euro(ca)}</td>
+        <td onclick="event.stopPropagation()" style="white-space:nowrap"><button class="icon-btn" onclick="openClient('${c.id}')">✎</button></td></tr>`;}).join('')}</tbody></table></div>`;
+}
+window.filterClients=q=>{q=q.toLowerCase();
+  const list=DB.clients.filter(c=>(clientName(c.id)+' '+(c.tel||'')+' '+(c.email||'')+' '+(c.ville||'')).toLowerCase().includes(q)).sort((a,b)=>(a.nom||'').localeCompare(b.nom||''));
+  $('#cliList').innerHTML=clientsTable(list);};
+window.clientDetail=id=>{
+  const c=clientById(id);if(!c)return;
+  const resas=DB.reservations.filter(r=>r.clientId===id).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const docs=DB.documents.filter(d=>d.clientId===id);
+  const body=`
+    <div class="detail-row"><span class="l">Téléphone</span><span class="v">${c.tel?`<a href="tel:${esc(c.tel)}" style="color:var(--gold-deep)">${esc(c.tel)}</a>`:'—'}</span></div>
+    <div class="detail-row"><span class="l">Email</span><span class="v">${esc(c.email||'—')}</span></div>
+    <div class="detail-row"><span class="l">Adresse</span><span class="v">${esc([c.adresse,c.ville].filter(Boolean).join(', ')||'—')}</span></div>
+    <div class="detail-row"><span class="l">Origine</span><span class="v">${esc(c.source||'—')}</span></div>
+    ${c.notes?`<div class="detail-row"><span class="l">Notes</span><span class="v" style="max-width:60%;font-weight:400">${esc(c.notes)}</span></div>`:''}
+    <div class="section-head" style="margin:16px 0 8px"><h2 style="font-size:16px">Événements</h2><span class="line"></span></div>
+    ${resas.length?resas.map(r=>{const t=evType(r.type);return `<div class="timeline-item" style="cursor:pointer" onclick="closeModal();resaDetail('${r.id}')">
+      <div class="ti-body"><div class="tt">${t.ic} ${esc(r.titre||t.label)} · ${fmtDateShort(r.date)}</div>
+      <div class="ts">${euro(r.montantTotal)} · reste ${euro(resteAPayer(r))}</div></div>${statutBadge(r.statut)}</div>`;}).join('')
+      :'<p class="muted" style="color:var(--muted);font-size:13px">Aucun événement.</p>'}
+    ${docs.length?`<div class="section-head" style="margin:16px 0 8px"><h2 style="font-size:16px">Documents</h2><span class="line"></span></div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px">${docs.map(d=>`<span class="badge b-gold" style="cursor:pointer" onclick="closeModal();viewDoc('${d.id}')">▤ ${esc(d.type)}</span>`).join('')}</div>`:''}`;
+  modal(clientName(id),body,
+    `<button class="btn btn-danger btn-sm" onclick="delClient('${id}')">Supprimer</button>
+     <button class="btn btn-ghost" onclick="closeModal();openResa(null);setTimeout(()=>{const s=document.getElementById('r_client');if(s)s.value='${id}'},50)">＋ Réservation</button>
+     <button class="btn btn-gold" onclick="closeModal();openClient('${id}')">Modifier</button>`,true);
+};
+window.openClient=(id=null)=>{
+  const c=id?clientById(id):{};
+  const body=`
+    <div class="row2">
+      <div class="field"><label>Prénom</label><input class="input" id="c_prenom" value="${esc(c.prenom||'')}"></div>
+      <div class="field"><label>Nom <span class="req">*</span></label><input class="input" id="c_nom" value="${esc(c.nom||'')}"></div></div>
+    <div class="row2">
+      <div class="field"><label>Téléphone</label><input class="input" id="c_tel" value="${esc(c.tel||'')}" placeholder="06 …"></div>
+      <div class="field"><label>Email</label><input type="email" class="input" id="c_email" value="${esc(c.email||'')}"></div></div>
+    <div class="row2">
+      <div class="field"><label>Adresse</label><input class="input" id="c_adresse" value="${esc(c.adresse||'')}"></div>
+      <div class="field"><label>Ville</label><input class="input" id="c_ville" value="${esc(c.ville||'')}"></div></div>
+    <div class="field"><label>Comment vous a-t-il/elle connu ?</label>
+      <select class="input" id="c_source"><option value="">—</option>${['Instagram','TikTok','Bouche à oreille','Mariages.net','Passage / vitrine','Ancien client','Autre'].map(o=>`<option ${c.source===o?'selected':''}>${o}</option>`).join('')}</select></div>
+    <div class="field"><label>Notes</label><textarea class="input" id="c_notes">${esc(c.notes||'')}</textarea></div>`;
+  modal(id?'Modifier le client':'Nouveau client',body,
+    `<button class="btn btn-ghost" onclick="closeModal()">Annuler</button><button class="btn btn-gold" onclick="saveClient('${id||''}')">Enregistrer</button>`);
+};
+window.saveClient=id=>{
+  const nom=$('#c_nom').value.trim();if(!nom){toast('⚠️ Le nom est obligatoire');return;}
+  const data={prenom:$('#c_prenom').value.trim(),nom,tel:$('#c_tel').value.trim(),email:$('#c_email').value.trim(),adresse:$('#c_adresse').value.trim(),ville:$('#c_ville').value.trim(),source:$('#c_source').value,notes:$('#c_notes').value.trim()};
+  if(id){Object.assign(clientById(id),data);}else{DB.clients.push({id:uid(),createdAt:Date.now(),...data});}
+  save();closeModal();render();toast('✓ Client enregistré');
+};
+window.delClient=id=>{if(!confirm('Supprimer ce client ? Ses réservations ne seront pas supprimées mais perdront le lien.'))return;
+  DB.clients=DB.clients.filter(c=>c.id!==id);DB.reservations.forEach(r=>{if(r.clientId===id)r.clientId=null;});save();closeModal();render();toast('Client supprimé');};
+
+/* =================================================================
+   6. DOCUMENTS (SCAN / UPLOAD avec menu déroulant)
+   ================================================================= */
+let docFilter='Tous';
+function viewDocuments(){
+  const docs=DB.documents.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+  const filtered=docFilter==='Tous'?docs:docs.filter(d=>d.type===docFilter);
+  return `
+  <div class="warn-box no-print">📷 Sur mobile/tablette, le bouton « Scanner » ouvre directement l'appareil photo pour numériser un contrat, un devis ou un reçu. Les documents sont enregistrés dans l'appareil — pensez à exporter une sauvegarde régulièrement.</div>
+  <div class="toolbar">
+    <label style="font-size:13px;color:var(--muted);font-weight:600">Filtrer :</label>
+    <select class="input" style="max-width:240px" onchange="docFilter=this.value;render()">
+      <option ${docFilter==='Tous'?'selected':''}>Tous</option>
+      ${DOC_TYPES.map(t=>`<option ${docFilter===t?'selected':''}>${t}</option>`).join('')}</select>
+    <div class="grow"></div>
+    <button class="btn btn-gold" onclick="openDoc()">📷 Scanner / Ajouter</button>
+  </div>
+  ${filtered.length?`<div class="doc-grid">${filtered.map(d=>docCard(d)).join('')}</div>`
+    :`<div class="card">${emptyState('▤','Aucun document','Numérisez un contrat, un devis ou un reçu d\'acompte')}</div>`}`;
+}
+function docCard(d){
+  const isImg=(d.dataUrl||'').startsWith('data:image');
+  const lien=d.reservationId?resaById(d.reservationId):(d.clientId?clientById(d.clientId):null);
+  const lienTxt=d.reservationId&&lien?(lien.titre||evType(lien.type).label):(d.clientId?clientName(d.clientId):'');
+  return `<div class="doc-card">
+    <div class="doc-thumb" onclick="viewDoc('${d.id}')">${isImg?`<img src="${d.dataUrl}" alt="">`:`<span class="pdf-ic">📄</span>`}</div>
+    <div class="doc-meta"><div class="t">${esc(d.nom||d.type)}</div>
+      <div class="s">${esc(d.type)} · ${fmtDateShort(d.date)}${lienTxt?' · '+esc(lienTxt):''}</div></div>
+    <div class="doc-actions">
+      <button onclick="viewDoc('${d.id}')">Voir</button>
+      <button onclick="downloadDoc('${d.id}')">⬇</button>
+      <button onclick="delDoc('${d.id}')">🗑</button></div></div>`;
+}
+window.openDoc=(clientId=null,resaId=null)=>{
+  const clientOpts=DB.clients.map(c=>`<option value="${c.id}" ${clientId===c.id?'selected':''}>${esc(clientName(c.id))}</option>`).join('');
+  const resaOpts=DB.reservations.map(r=>`<option value="${r.id}" ${resaId===r.id?'selected':''}>${fmtDateShort(r.date)} · ${esc(r.titre||evType(r.type).label)}</option>`).join('');
+  const body=`
+    <div class="field"><label>Type de document <span class="req">*</span></label>
+      <select class="input" id="d_type">${DOC_TYPES.map(t=>`<option>${t}</option>`).join('')}</select></div>
+    <div class="field"><label>Libellé</label><input class="input" id="d_nom" placeholder="Ex : Contrat mariage Sofia & Karim"></div>
+    <div class="row2">
+      <div class="field"><label>Lier à un client</label><select class="input" id="d_client"><option value="">—</option>${clientOpts}</select></div>
+      <div class="field"><label>Lier à une réservation</label><select class="input" id="d_resa"><option value="">—</option>${resaOpts}</select></div></div>
+    <div class="field"><label>Fichier / Photo <span class="req">*</span></label>
+      <input type="file" id="d_file" accept="image/*,application/pdf" capture="environment" class="input" style="padding:9px">
+      <div class="hint">📷 Sur téléphone : ouvre l'appareil photo. Sur ordinateur : choisir un fichier (image ou PDF). Les images sont automatiquement compressées.</div></div>
+    <div id="d_preview" style="margin-top:8px"></div>`;
+  modal('Numériser / Ajouter un document',body,
+    `<button class="btn btn-ghost" onclick="closeModal()">Annuler</button><button class="btn btn-gold" id="d_save" onclick="saveDoc()">Enregistrer</button>`);
+  $('#d_file').addEventListener('change',e=>{
+    const f=e.target.files[0];if(!f)return;
+    $('#d_preview').innerHTML='<span class="muted" style="font-size:13px;color:var(--muted)">Traitement…</span>';
+    processFile(f,(dataUrl)=>{ window._docData=dataUrl;
+      $('#d_preview').innerHTML=dataUrl.startsWith('data:image')
+        ?`<img src="${dataUrl}" style="max-width:100%;max-height:240px;border-radius:10px;border:1px solid var(--line)">`
+        :`<div class="badge b-gold">📄 PDF prêt (${Math.round(dataUrl.length/1370)} Ko)</div>`;
+      if(!$('#d_nom').value) $('#d_nom').value=$('#d_type').value;
+    });
+  });
+};
+function processFile(file,cb){
+  if(file.type==='application/pdf'||!file.type.startsWith('image')){
+    const fr=new FileReader();fr.onload=()=>cb(fr.result);fr.readAsDataURL(file);return;
+  }
+  const fr=new FileReader();
+  fr.onload=()=>{const img=new Image();img.onload=()=>{
+    const max=1400;let{width:w,height:h}=img;
+    if(w>max||h>max){const r=Math.min(max/w,max/h);w=Math.round(w*r);h=Math.round(h*r);}
+    const cv=document.createElement('canvas');cv.width=w;cv.height=h;
+    cv.getContext('2d').drawImage(img,0,0,w,h);
+    cb(cv.toDataURL('image/jpeg',0.72));
+  };img.src=fr.result;};
+  fr.readAsDataURL(file);
+}
+window.saveDoc=()=>{
+  if(!window._docData){toast('⚠️ Ajoutez d\'abord un fichier ou une photo');return;}
+  DB.documents.push({id:uid(),type:$('#d_type').value,nom:$('#d_nom').value.trim()||$('#d_type').value,
+    clientId:$('#d_client').value||null,reservationId:$('#d_resa').value||null,dataUrl:window._docData,date:todayStr()});
+  window._docData=null;save();closeModal();
+  if(view!=='documents')toast('✓ Document enregistré');else render();
+  toast('✓ Document enregistré');
+};
+window.viewDoc=id=>{const d=DB.documents.find(x=>x.id===id);if(!d)return;
+  const isImg=(d.dataUrl||'').startsWith('data:image');
+  modal(d.nom||d.type, isImg?`<img src="${d.dataUrl}" style="width:100%;border-radius:10px">`
+    :`<div style="text-align:center;padding:30px"><div style="font-size:60px">📄</div><p class="muted" style="color:var(--muted)">Document PDF — cliquez pour télécharger</p></div>`,
+    `<button class="btn btn-ghost" onclick="downloadDoc('${id}')">⬇ Télécharger</button><button class="btn btn-gold" onclick="closeModal()">Fermer</button>`,true);
+};
+window.downloadDoc=id=>{const d=DB.documents.find(x=>x.id===id);if(!d)return;
+  const a=document.createElement('a');a.href=d.dataUrl;
+  a.download=(d.nom||d.type).replace(/[^a-z0-9]/gi,'_')+(d.dataUrl.startsWith('data:image')?'.jpg':'.pdf');a.click();};
+window.delDoc=id=>{if(!confirm('Supprimer ce document ?'))return;DB.documents=DB.documents.filter(d=>d.id!==id);save();render();toast('Document supprimé');};
+
+/* =================================================================
+   7. PRESTATIONS & TARIFS
+   ================================================================= */
+function viewTarifs(){
+  const cats=[...new Set(DB.prestations.map(p=>p.cat))];
+  return `<div class="warn-box no-print">✦ Ce catalogue sert à composer rapidement les réservations et à calculer automatiquement le montant d'un contrat.</div>
+  ${cats.map(cat=>`<div class="section-head"><h2>${esc(cat)}</h2><span class="line"></span></div>
+    <div class="card tbl-wrap"><table class="tbl"><thead><tr><th>Prestation</th><th>Tarif</th><th>Unité</th><th></th></tr></thead>
+    <tbody>${DB.prestations.filter(p=>p.cat===cat).map(p=>`<tr>
+      <td class="name">${esc(p.nom)}</td><td class="name">${euro2(p.prix)}</td><td class="muted">${esc(p.unite)}</td>
+      <td style="text-align:right;white-space:nowrap"><button class="icon-btn" onclick="openPresta('${p.id}')">✎</button>
+      <button class="icon-btn" onclick="delPresta('${p.id}')">🗑</button></td></tr>`).join('')}</tbody></table></div>`).join('')}`;
+}
+window.openPresta=(id=null)=>{
+  const p=id?DB.prestations.find(x=>x.id===id):{unite:'forfait'};
+  const body=`
+    <div class="field"><label>Nom <span class="req">*</span></label><input class="input" id="t_nom" value="${esc(p.nom||'')}"></div>
+    <div class="row2">
+      <div class="field"><label>Catégorie</label><input class="input" id="t_cat" list="catlist" value="${esc(p.cat||'')}">
+        <datalist id="catlist">${[...new Set(DB.prestations.map(x=>x.cat))].map(c=>`<option>${esc(c)}</option>`).join('')}</datalist></div>
+      <div class="field"><label>Prix (€) <span class="req">*</span></label><input type="number" min="0" class="input" id="t_prix" value="${p.prix||''}"></div></div>
+    <div class="field"><label>Unité</label><select class="input" id="t_unite">${['forfait','par personne','par table','par tenue','par heure'].map(u=>`<option ${p.unite===u?'selected':''}>${u}</option>`).join('')}</select></div>`;
+  modal(id?'Modifier la prestation':'Nouvelle prestation',body,
+    `<button class="btn btn-ghost" onclick="closeModal()">Annuler</button><button class="btn btn-gold" onclick="savePresta('${id||''}')">Enregistrer</button>`);
+};
+window.savePresta=id=>{const nom=$('#t_nom').value.trim();if(!nom){toast('⚠️ Nom requis');return;}
+  const data={nom,cat:$('#t_cat').value.trim()||'Autre',prix:parseFloat($('#t_prix').value)||0,unite:$('#t_unite').value};
+  if(id){Object.assign(DB.prestations.find(x=>x.id===id),data);}else{DB.prestations.push({id:uid(),...data});}
+  save();closeModal();render();toast('✓ Prestation enregistrée');};
+window.delPresta=id=>{if(!confirm('Supprimer cette prestation ?'))return;DB.prestations=DB.prestations.filter(p=>p.id!==id);save();render();toast('Prestation supprimée');};
+
+/* =================================================================
+   8. SAUVEGARDE / PARAMÈTRES
+   ================================================================= */
+function viewParametres(){
+  const size=Math.round((localStorage.getItem(STORE_KEY)||'').length/1024);
+  return `
+  <div class="card card-pad" style="margin-bottom:18px">
+    <h2 style="font-size:18px;margin-bottom:6px">Sauvegarde de vos données</h2>
+    <p class="muted" style="color:var(--muted);font-size:14px;margin-bottom:16px">Toutes les données sont enregistrées dans ce navigateur uniquement (${DB.clients.length} clients, ${DB.reservations.length} réservations, ${DB.documents.length} documents — ${size} Ko). Exportez régulièrement un fichier de sauvegarde, surtout avant de vider le cache ou de changer d'appareil.</p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn btn-gold" onclick="exportData()">⬇ Exporter une sauvegarde</button>
+      <button class="btn btn-ghost" onclick="document.getElementById('importFile').click()">⬆ Importer une sauvegarde</button>
+      <input type="file" id="importFile" accept="application/json" style="display:none" onchange="importData(this.files[0])">
+    </div>
+  </div>
+  <div class="card card-pad">
+    <h2 style="font-size:18px;margin-bottom:6px;color:var(--wine)">Zone sensible</h2>
+    <p class="muted" style="color:var(--muted);font-size:14px;margin-bottom:14px">Réinitialiser efface toutes les données (clients, réservations, paiements, documents).</p>
+    <button class="btn btn-danger" onclick="resetAll()">Tout réinitialiser</button>
+  </div>`;
+}
+window.exportData=()=>{const blob=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download=`majestic-sauvegarde-${todayStr()}.json`;a.click();toast('✓ Sauvegarde exportée');};
+window.importData=file=>{if(!file)return;const fr=new FileReader();
+  fr.onload=()=>{try{const d=JSON.parse(fr.result);
+    if(!d.clients||!d.reservations){toast('⚠️ Fichier invalide');return;}
+    if(!confirm('Remplacer toutes les données actuelles par cette sauvegarde ?'))return;
+    DB=Object.assign(seed(),d);save();render();toast('✓ Données importées');
+  }catch(e){toast('⚠️ Fichier illisible');}};fr.readAsText(file);};
+window.resetAll=()=>{if(!confirm('⚠️ Effacer TOUTES les données ? Cette action est irréversible.'))return;
+  if(!confirm('Dernière confirmation : tout supprimer ?'))return;
+  DB=seed();save();go('dashboard');toast('Données réinitialisées');};
+
+/* =================================================================
+   UTILITAIRES UI
+   ================================================================= */
+function emptyState(ic,t,s){return `<div class="empty"><div class="e-ic">${ic}</div><h3 style="color:var(--ink);font-size:17px;margin-bottom:4px">${t}</h3><p>${s}</p></div>`;}
+function modal(title,body,foot='',wide=false){
+  $('#overlay').innerHTML=`<div class="modal ${wide?'wide':''}">
+    <div class="modal-head"><h3>${title}</h3><button class="close" onclick="closeModal()">×</button></div>
+    <div class="modal-body">${body}</div>
+    ${foot?`<div class="modal-foot">${foot}</div>`:''}</div>`;
+  $('#overlay').classList.add('show');
+}
+window.closeModal=()=>{$('#overlay').classList.remove('show');$('#overlay').innerHTML='';window._docData=null;};
+$('#overlay').addEventListener('click',e=>{if(e.target===$('#overlay'))closeModal();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+
+let toastT;
+function toast(msg){const t=$('#toast');t.innerHTML=`<span class="t-ic">✦</span>${msg}`;t.classList.add('show');
+  clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove('show'),2600);}
+window.toast=toast;
+function bindActions(){/* hooks futurs */}
+
+/* =================================================================
+   COMMANDE VOCALE (mini-IA par mots-clés, 100% dans le navigateur)
+   ================================================================= */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+const vnorm = s => (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let recog=null, voiceFinal='', voiceTimer=null;
+
+window.voiceStart=()=>{
+  if(!SR){
+    modal('Commande vocale indisponible',
+      `<p style="font-size:14px;color:var(--muted)">La reconnaissance vocale n'est pas disponible ici. Sur iPhone, ouvrez l'application dans <b>Safari</b> avec une connexion internet. Sur ordinateur, utilisez <b>Chrome</b> ou <b>Safari</b>.</p>`,
+      `<button class="btn btn-gold" onclick="closeModal()">Compris</button>`);
+    return;
+  }
+  voiceFinal='';
+  $('#voiceTranscript').textContent='…';
+  $('#voiceStatus').textContent='Je vous écoute…';
+  $('#voiceMic').classList.add('on');
+  $('#fabVoice').classList.add('listening');
+  $('#voiceSheet').classList.add('show');
+  try{
+    recog=new SR(); recog.lang='fr-FR'; recog.continuous=false; recog.interimResults=true; recog.maxAlternatives=1;
+    recog.onresult=e=>{
+      let interim='',fin='';
+      for(let i=e.resultIndex;i<e.results.length;i++){
+        const tr=e.results[i][0].transcript;
+        if(e.results[i].isFinal) fin+=tr; else interim+=tr;
+      }
+      if(fin) voiceFinal+=fin;
+      $('#voiceTranscript').textContent=(voiceFinal+' '+interim).trim()||'…';
+      clearTimeout(voiceTimer); voiceTimer=setTimeout(voiceStop,1900); // sécurité iOS : le micro ne se coupe pas seul
+    };
+    recog.onerror=ev=>{
+      $('#voiceMic').classList.remove('on'); $('#fabVoice').classList.remove('listening');
+      $('#voiceStatus').textContent='Micro indisponible';
+      if(ev.error==='not-allowed'||ev.error==='service-not-allowed')
+        $('#voiceTranscript').textContent="Autorisez l'accès au micro dans les réglages du téléphone.";
+      else $('#voiceTranscript').textContent="Réessayez (connexion internet requise pour la dictée).";
+    };
+    recog.onend=()=>{ $('#voiceMic').classList.remove('on'); $('#fabVoice').classList.remove('listening'); };
+    recog.start();
+  }catch(e){ toast('⚠️ Micro indisponible'); voiceCancel(); }
+};
+window.voiceStop=()=>{
+  clearTimeout(voiceTimer);
+  try{ recog&&recog.stop(); }catch(e){}
+  const text=(voiceFinal.trim()|| ($('#voiceTranscript').textContent||'').trim());
+  $('#voiceSheet').classList.remove('show');
+  $('#voiceMic').classList.remove('on'); $('#fabVoice').classList.remove('listening');
+  if(text && text!=='…') voiceInterpret(text);
+};
+window.voiceCancel=()=>{
+  clearTimeout(voiceTimer);
+  try{ recog&&recog.abort(); }catch(e){}
+  $('#voiceSheet').classList.remove('show');
+  $('#voiceMic').classList.remove('on'); $('#fabVoice').classList.remove('listening');
+};
+
+function voiceParseDate(t){
+  const n=vnorm(t), now=new Date(), iso=d=>d.toISOString().slice(0,10);
+  if(/aujourd/.test(n)) return iso(now);
+  if(/apres-?demain/.test(n)){const d=new Date(now);d.setDate(d.getDate()+2);return iso(d);}
+  if(/\bdemain\b/.test(n)){const d=new Date(now);d.setDate(d.getDate()+1);return iso(d);}
+  const jours={dimanche:0,lundi:1,mardi:2,mercredi:3,jeudi:4,vendredi:5,samedi:6};
+  for(const j in jours){ if(n.includes(j)){
+    const d=new Date(now); let diff=(jours[j]-d.getDay()+7)%7; if(diff===0)diff=7; d.setDate(d.getDate()+diff); return iso(d);
+  }}
+  const mois={janvier:1,fevrier:2,mars:3,avril:4,mai:5,juin:6,juillet:7,aout:8,septembre:9,octobre:10,novembre:11,decembre:12};
+  let m=n.match(/(\d{1,2})\s+(janvier|fevrier|mars|avril|mai|juin|juillet|aout|septembre|octobre|novembre|decembre)(?:\s+(\d{4}))?/);
+  if(m){ const day=+m[1],mo=mois[m[2]]; let yr=m[3]?+m[3]:now.getFullYear();
+    let d=new Date(yr,mo-1,day); if(!m[3] && d<new Date(now.toDateString())) d=new Date(yr+1,mo-1,day); return iso(d); }
+  m=n.match(/(\d{1,2})[\/\-](\d{1,2})(?:[\/\-](\d{2,4}))?/);
+  if(m){ let yr=m[3]?(+m[3]<100?2000+(+m[3]):+m[3]):now.getFullYear(); return iso(new Date(yr,(+m[2])-1,+m[1])); }
+  return '';
+}
+function voiceParseType(t){
+  const n=vnorm(t);
+  if(/baby ?shower/.test(n))return'babyshower';
+  if(/fiancaille/.test(n))return'fiancailles';
+  if(/henn|negafa/.test(n))return'henne';
+  if(/mariage/.test(n))return'mariage';
+  if(/anniversaire/.test(n))return'anniversaire';
+  if(/bapteme|communion/.test(n))return'bapteme';
+  if(/seminaire|entreprise|professionnel/.test(n))return'seminaire';
+  return null;
+}
+let _voiceAct=null;
+function voiceConfirm(say,action){
+  _voiceAct=action;
+  modal('🎤 Commande vocale',
+    `<div style="text-align:center;padding:4px 0">
+      <div style="font-size:14px;color:var(--muted);margin-bottom:8px">J'ai compris :</div>
+      <div style="font-family:'Playfair Display',serif;font-size:21px;color:var(--ink);line-height:1.3">${esc(say)}</div>
+      <p style="font-size:13px;color:var(--muted);margin-top:12px">Le formulaire va s'ouvrir pré-rempli — vérifiez et complétez avant d'enregistrer.</p></div>`,
+    `<button class="btn btn-ghost" onclick="closeModal();voiceStart()">🎤 Recommencer</button>
+     <button class="btn btn-gold" onclick="closeModal();_voiceAct&&_voiceAct()">Continuer</button>`);
+}
+function voiceInterpret(text){
+  const n=vnorm(text);
+  const grab=re=>{const m=n.match(re);return m?parseInt(m[1]):null;};
+  const date=voiceParseDate(text), type=voiceParseType(text);
+  const invites=grab(/(\d+)\s*(?:invit|personne|convive)/);
+  const montant=grab(/(\d+)\s*(?:euro|€)/);
+  const isRdv=/rendez-?vous|\brdv\b|\bvisite\b|essayage|degustation|signature/.test(n);
+  const isPay=/acompte|paiement|versement|encaisser|\bpaye\b|\bregle\b/.test(n)&&!isRdv;
+  const isDoc=/document|scann|\bscan\b|contrat|devis|recu|facture/.test(n);
+  const isClient=/(nouveau|nouvelle|ajout|cree|creer).{0,14}client|fiche client/.test(n);
+  const isResa=/reserv|evenement|booking/.test(n)||(type&&!isRdv&&!isPay&&!isDoc);
+
+  if(isClient){
+    let nom=null,mn=text.match(/(?:client|cliente|nomme[e]?|appel[ée]+|pour)\s+([A-Za-zÀ-ÿ][\wÀ-ÿ'’-]+(?:\s+[A-Za-zÀ-ÿ][\wÀ-ÿ'’-]+){0,2})/);
+    if(mn)nom=mn[1].trim();
+    voiceConfirm('Nouveau client'+(nom?' : '+nom:''),()=>{openClient();setTimeout(()=>{if(nom){const p=nom.split(/\s+/);$('#c_prenom').value=p[0]||'';$('#c_nom').value=p.slice(1).join(' ')||p[0];}},70);});
+  } else if(isPay){
+    voiceConfirm('Enregistrer un paiement'+(montant?' de '+montant+' €':''),()=>{openPaiement();setTimeout(()=>{if(montant)$('#p_montant').value=montant;},70);});
+  } else if(isDoc){
+    voiceConfirm('Numériser / ajouter un document',()=>openDoc());
+  } else if(isRdv){
+    const obj=/essayage/.test(n)?'Essayage robe / negafa':/degustation/.test(n)?'Dégustation traiteur':/signature/.test(n)?'Signature du contrat':/visite/.test(n)?'Visite de la salle':'Visite de la salle';
+    voiceConfirm('Rendez-vous — '+obj+(date?' le '+fmtDateShort(date):''),()=>{openRdv();setTimeout(()=>{if(date)$('#rv_date').value=date;const s=$('#rv_objet');if(s)s.value=obj;},70);});
+  } else if(isResa||type||date){
+    const t=type?evType(type):null;
+    voiceConfirm('Réservation'+(t?' — '+t.label:'')+(date?' le '+fmtDateShort(date):'')+(invites?' · '+invites+' invités':''),
+      ()=>{openResa();setTimeout(()=>{if(type)$('#r_type').value=type;if(date)$('#r_date').value=date;if(invites)$('#r_inv').value=invites;if(montant)$('#r_montant').value=montant;},70);});
+  } else if(/tableau|accueil|dashboard/.test(n)){ go('dashboard');
+  } else if(/calendrier|reservation/.test(n)){ go('calendrier');
+  } else if(/paiement|acompte/.test(n)){ go('paiements');
+  } else if(/client/.test(n)){ go('clients');
+  } else if(/document/.test(n)){ go('documents');
+  } else if(/tarif|prestation/.test(n)){ go('tarifs');
+  } else {
+    modal('Commande non reconnue',
+      `<p style="font-size:14px">J'ai entendu : « <i>${esc(text)}</i> »</p>
+       <p style="font-size:13px;color:var(--muted);margin-top:10px">Essayez par exemple : « Réservation mariage le 12 septembre pour 150 invités », « Rendez-vous essayage samedi », « Nouveau client Sofia Bennani », « Acompte de 500 euros ».</p>`,
+      `<button class="btn btn-ghost" onclick="closeModal()">Fermer</button><button class="btn btn-gold" onclick="closeModal();voiceStart()">🎤 Réessayer</button>`);
+  }
+}
+
+/* ---------- DÉMARRAGE ---------- */
+render();
+</script>
+</body>
+</html>
