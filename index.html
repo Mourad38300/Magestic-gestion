@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="theme-color" content="#1C1A17" />
+<meta name="theme-color" content="#FBF8F2" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="Majestic" />
 <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAFDElEQVR4nO3dT24URxhA8W5rlpFZBvHHmAVHAHIAcgWcOIeANThCLMwaboG5QjhAAodAyQ0C2ZOFNcKaMZ6u7qqur16/n+SNDbir6/lzT2uY6W/d+PFrJ0Hs1T4AKSeDFopBC8WghWLQQjFooRi0UAxaKAYtFIMWikELxaCFYtBCMWihrPraRyBl5IQWikELxaCFYtBCMWihGLRQDFooq84b0QJxQgvFoIVi0EIxaKEYtFBWtQ+A7uP7N1ufu//oSYUjWYb+4KavPlrCh0tC3vTAsLPzkqOAITGn/DkNZ9CZpUZq1HkZtFAMOqOx09YpnY9BC2XV+eykINyHHJzQQjFooRh0Rg8ePZ3172mbQQvFoDNLnbZO57wMuoChkRpzfv3Bzes+OamgD+9fb33OkMvx6aOF/f3xRe1DWJT+zi0ndCnvXl377tceP/t3xiNZDq+hhWLQhVw1nYd8XeMYtFAMuoCh09cpnZ9BC6XaXY6//ni99bmHPz+d/ThyGzN1CXc8ouzn7EFftvBNrYY95RKi1aij7eeslxxDFp/y51RXxP2cLejURbUW9dQHeK09QIy6nz4oFMosQY/96WxlSuearq1M6cj76YQWikFPlHuqtjKlozJooez13fkrQpT8mGKO4xv7UWqavnt1rfraWt3PWSb0TyNvrI/9eyor8n56yTHSWeFr3dL/PtVsQaf+dDqdY4u6n7NO6KGLih7zXNMz+pSOuJ/9YaVn2/15yU32i/+h9Cjok3VqRNbCubhz/+XW12sMpmpBd93uOCJupEGfi7p3oR8URvuVW+t4PA/DhX/z+vXJO3oeb0rNKsA+nZ0mhFzpeENP6IuSTqbfH/f9h2om6K5r56TStHTe+8PbdV85aezJmvMSJNKGtrDumpeHe60+M+D8ZMc+xjLmWfO0H+J6PTV1ybHp7HQf8T1SLHHNKZp/9dH1yT96/rnykbSv5ZDXZnn66By/zM9O97MfW9QNjr7Wmj01fcmx6e3pfvc208bk+ndKybnO6GtNUT3oXwpcKpA2qKQS56nEfqaoHnQpUzarlR+IJawxVfMPCq+y3rTaUyMSashr2Al9Ucomtrbh5LWNsYigu24Zm3mVpax/MUF33e5H9K1u+q41tbquMRYV9NpSNngp67woRNA1HrRtbnbrmx9hPREefKPvcuxCvAvS+g/mVCEmdG2UCCjrmMKghWLQQjFooaz6nM/h1KJFaCnMhP71hHOnYYmi7F+YoKUcDFooBi0UgxaKQQvFoIUSKugot36UJtK+hQpamsqghWLQQjFooRi0UAxaKNVffXTz4zjQLSDtdnzyuXoz2FcflQxaKKvzQS2NFasfJ7RQDFooIYM+PvlS+xA0QMR9Chm0NFb4N69XYAHbcUILxaCFYtBCMWihhA36+Pd4t4T0TdT9CRu0NMYq4J0XNSBqN05ooRi0UAxaKOHf1u3TP//VPgRtuHvwQ+1D+K7QE/q3oLeGli7yvoQOWkpl0EIxaKEYtFAMWigGLRSDFopBC8WgheKb1ytZ5Gac0EIxaKEYtFAMWigGLZT+3uGNr7UPQsrFCS0UgxaK77EiFCe0UAxaKAYtFIMWikELxVcfFYoTWigGLRSDFopBC8WghWLQQjFoofjm9UJxQgvFoIVi0EIxaKEYtFAMWig+fVQoTmihGLRQDFooBi0UgxaKQQvFoIVi0EIxaKEYtFAMWigGLRSDFopBC+V/+8QJO1ZkRUgAAAAASUVORK5CYII=" />
 <title>Majestic Palace — Gestion</title>
@@ -60,7 +60,7 @@ input,select,textarea{font-family:inherit;font-size:15px}
   display:flex;flex-direction:column;position:sticky;top:0;height:100vh;
   border-right:1px solid #00000022;
 }
-.brand{padding:26px 22px 18px;border-bottom:1px solid #ffffff14}
+.brand{padding:26px 22px 18px;padding-top:calc(26px + env(safe-area-inset-top));border-bottom:1px solid #ffffff14}
 .brand .crest{display:flex;align-items:center;gap:12px}
 .crest svg{width:34px;height:34px;flex-shrink:0}
 .brand .name{font-family:'Playfair Display',serif;font-weight:700;font-size:21px;letter-spacing:.5px;color:#fff;line-height:1.1}
@@ -82,6 +82,9 @@ input,select,textarea{font-family:inherit;font-size:15px}
 .topbar{
   display:flex;align-items:center;justify-content:space-between;gap:14px;
   padding:18px 30px;background:var(--ivory);border-bottom:1px solid var(--line);
+  padding-top:calc(18px + env(safe-area-inset-top));
+  padding-left:calc(30px + env(safe-area-inset-left));
+  padding-right:calc(30px + env(safe-area-inset-right));
   position:sticky;top:0;z-index:30;
 }
 .topbar .title h1{font-size:25px;font-weight:700;color:var(--ink)}
@@ -246,7 +249,7 @@ textarea.input{resize:vertical;min-height:72px}
   .sidebar.open{transform:none}
   .menu-btn{display:inline-flex;align-items:center;justify-content:center}
   .content{padding:18px 16px 60px}
-  .topbar{padding:14px 16px}
+  .topbar{padding:14px 16px;padding-top:calc(14px + env(safe-area-inset-top))}
   .topbar .title h1{font-size:21px}
   .row2,.row3{grid-template-columns:1fr}
   .checks{grid-template-columns:1fr}
@@ -254,7 +257,7 @@ textarea.input{resize:vertical;min-height:72px}
   .nav-backdrop.show{position:fixed;inset:0;background:rgba(0,0,0,.4);z-index:80}
 }
 /* ---------- COMMANDE VOCALE ---------- */
-.fab-voice{position:fixed;right:20px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;border:none;
+.fab-voice{position:fixed;right:20px;bottom:calc(22px + env(safe-area-inset-bottom));z-index:60;width:62px;height:62px;border-radius:50%;border:none;
   background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:#241f19;font-size:25px;
   box-shadow:0 12px 30px rgba(201,162,39,.45);display:flex;align-items:center;justify-content:center;transition:.15s}
 .fab-voice:hover{transform:translateY(-2px) scale(1.05)}
